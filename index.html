@@ -118,6 +118,19 @@
   .involve-grid--3col { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* Getting There: at wide only, sit Google Maps under the image */
+@media (min-width: 769px) {
+  .two-col--getting-there {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    direction: ltr;
+    align-items: start;
+  }
+  .two-col--getting-there .two-col__text { grid-column: 2; grid-row: 1 / -1; }
+  .two-col--getting-there .two-col__media { grid-column: 1; grid-row: 1; }
+  .two-col--getting-there .getting-there-map-btn { grid-column: 1; grid-row: 2; justify-self: start; margin-top: 1rem; margin-left: 0; margin-right: 0; }
+}
+
 /* Involve carousel */
 .involve-carousel {
   position: relative;
@@ -355,7 +368,7 @@
 <div class="two-col">
   <div class="two-col__text">
     <div class="sec-inner">
-      <p>If you'd like to make this a joint do, let me know! I'm well up for joining forces. We can have an awkward chat about changing the URL.</p>
+      <p>If you'd like to make this a joint do, let me know! I'm well up for joining forces. Let's have an awkward chat about changing the URL.</p>
       <a class="involve-cta" href="#rsvp">Buddy up!</a>
     </div>
   </div>
@@ -538,35 +551,17 @@
 <div class="sec-aura sec-aura--getting-there"></div>
 <h2>Getting There</h2>
 <div class="sec-inner">
-<div class="two-col two-col--flip">
+<div class="two-col two-col--flip two-col--getting-there">
   <div class="two-col__text">
     <p>The Barge Inn is at <strong class="pale">Honey Street, Pewsey, SN9 5PS</strong>, down a no-through road off the B3087. Satnav gets you there but the last stretch is a single-track lane, so take it steady.</p>
-    <div class="dist-band reveal">
-<div class="dist-item">
-<div class="dist-city">Manchester</div>
-<div class="dist-detail"><span>3 hrs 15</span> by car<br/><span>4 hrs 45</span> by train</div>
-</div>
-<div class="dist-item">
-<div class="dist-city">Sheffield</div>
-<div class="dist-detail"><span>3 hrs 30</span> by car<br/><span>4 hrs 30</span> by train</div>
-</div>
-<div class="dist-item">
-<div class="dist-city">Bristol</div>
-<div class="dist-detail"><span>1 hr</span> by car<br/><span>1 hr</span> by train</div>
-</div>
-<div class="dist-item">
-<div class="dist-city">Central London</div>
-<div class="dist-detail"><span>2 hrs</span> by car<br/><span>1 hr</span> Paddington to Pewsey</div>
-</div>
-</div>
-<div class="travel-grid">
+    <div class="travel-grid">
 <div class="tcard reveal"><div class="tcard-lbl">By Car</div><p>SN9 5PS on the satnav, off the B3087. Parking on site.</p></div>
 <div class="tcard reveal"><div class="tcard-lbl">By Train</div><p>Pewsey station is about 3 miles. Flag in the form if you need a lift coordinating.</p></div>
 <div class="tcard reveal"><div class="tcard-lbl">By Narrowboat</div><p>It's right on the Kennet &amp; Avon. If you have access to a boat, this is your moment.</p></div>
 <div class="tcard reveal"><div class="tcard-lbl">Lift Share</div><p>There'll be lots of crossover in where people are coming from. Flag it in the form.</p></div>
 </div>
-<a class="map-btn" href="https://maps.google.com/?q=The+Barge+Inn+Honey+Street+Pewsey+SN9+5PS" target="_blank">Google Maps</a>
   </div>
+  <a class="map-btn getting-there-map-btn" href="https://maps.google.com/?q=The+Barge+Inn+Honey+Street+Pewsey+SN9+5PS" target="_blank">Google Maps</a>
   <div class="two-col__media">
     <img src="images/GettingThere.jpg" alt="" class="col-photo col-photo--landscape grain-overlay reveal" style="object-position: center top;">
   </div>
